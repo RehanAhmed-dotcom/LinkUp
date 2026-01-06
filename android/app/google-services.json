@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1034136492690",
+    "project_id": "linkupchat-45b21",
+    "storage_bucket": "linkupchat-45b21.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034136492690:android:fd273913671df85312e44b",
+        "android_client_info": {
+          "package_name": "com.linkupuser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9Tvi1h6jSCU8w4lRggdUOoIGwlUDoYb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
